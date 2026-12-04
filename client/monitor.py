@@ -1,4 +1,4 @@
-#CoreMetric - Learning code
+# CoreMetric - Learning code
 
 cpu_name = "AMD Ryzen 7 9800X3D"
 cpu_cores = 8
@@ -18,5 +18,5 @@ print("CoreMetric hardware summary")
 print(f"CPU: {cpu_name} ({cpu_cores} cores, {cpu_threads} threads)")
 print(f"GPU: {gpu_name} ({gpu_vram_gb} GB VRAM)")
 print(f"Screen: {screen_width} x {screen_height} ({pixels_total} pixels)")
-print(f"Monitor Refresh Rate: {monitor_refresh_hz}hz")
+print(f"Monitor Refresh Rate: {monitor_refresh_hz} Hz")
 print(f"Overclocked: {is_overclocked}") 
