@@ -16,7 +16,7 @@ monitor_refresh_hz = 240
 #Live readings
 cpu_usage_percent = psutil.cpu_percent(interval=1)
 ram = psutil.virtual_memory()
-ram_used = round(ram.used / 1024**3, 1)
+ram_used = round((ram.total - ram.available) / 1024**3, 1)
 ram_total = round(ram.total / 1024 ** 3, 1)
 
 print("CoreMetric hardware summary")
