@@ -1,5 +1,6 @@
 # CoreMetric - Learning code
 import psutil
+from datetime import datetime
 
 # Fixed facts (read once)
 cpu_name = "AMD Ryzen 7 9800X3D"
@@ -28,6 +29,7 @@ print(f"RAM: {ram_total} GB")
 print("Live readings (press Ctrl+C to stop)")
 
 while True:
+    timestamp = datetime.now().strftime("%H:%M:%S")
     cpu_usage_percent = psutil.cpu_percent(interval=1)
     ram = psutil.virtual_memory()
     ram_used = round((ram.total - ram.available) / 1024**3, 1)
