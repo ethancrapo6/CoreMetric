@@ -34,3 +34,4 @@ while True:
     ram = psutil.virtual_memory()
     ram_used = round((ram.total - ram.available) / 1024**3, 1)
     print(f"CPU: {cpu_usage_percent}% | RAM: {ram_used} GB of {ram_total} GB ({ram.percent}%)")
+    print(f"{timestamp} | CPU: {cpu_usage_percent}% | RAM: {ram_used} GB of {ram_total} GB ({ram.percent}%)")
